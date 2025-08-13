@@ -1,0 +1,17 @@
+body{
+    background-image: url('../img/fondoWeb.png');
+}
+
+.UserLogin{
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 20%;
+    margin-left: 40%;
+}
+
+.textForm{
+    background-color: aqua;
+}
+
+.Anotacion{
+    background-color: violet;
+}
